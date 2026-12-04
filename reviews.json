@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:44:48.580Z",
+  "generatedAt": "2026-12-04T09:05:24.982Z",
   "app": {
     "name": "Solius",
     "appleId": "6762333424",
@@ -34,6 +34,17 @@
   "errors": [],
   "reviews": [
     {
+      "id": "apple-14864679012",
+      "source": "App Store",
+      "author": "Azyouwish602",
+      "rating": 5,
+      "title": "VeeF.",
+      "content": "Super easy to use, and now part of my weekly routine!",
+      "date": "2026-12-02T19:07:14-07:00",
+      "version": "1.14",
+      "country": "us"
+    },
+    {
       "id": "apple-14675378911",
       "source": "App Store",
       "author": "baileyandtheo",
@@ -53,17 +64,6 @@
       "content": "A few minutes UVB light therapy for a full body health impact. It’s incredibly easy to fit into my week. Hard to beat the effort-to-benefit ratio.",
       "date": "2026-09-17T19:20:46-07:00",
       "version": "1.12",
-      "country": "us"
-    },
-    {
-      "id": "apple-14483811825",
-      "source": "App Store",
-      "author": "Azyouwish602",
-      "rating": 5,
-      "title": "So easy and much needed",
-      "content": "Easy to use, and easy to fit into my busy schedule. Easily my best purchase of the year!",
-      "date": "2026-08-28T16:10:45-07:00",
-      "version": "1.9",
       "country": "us"
     },
     {

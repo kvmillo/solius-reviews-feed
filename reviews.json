@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T15:30:50.021Z",
+  "generatedAt": "2026-12-26T19:55:14.834Z",
   "app": {
     "name": "Solius",
     "appleId": "6762333424",
     "googlePackage": "com.solius.lighttherapy"
   },
   "aggregate": {
-    "totalRatings": 78,
+    "totalRatings": 80,
     "averageRating": 5,
     "apple": {
-      "ratingCount": 73,
+      "ratingCount": 75,
       "average": 5,
       "storeUrl": "https://apps.apple.com/us/app/solius/id6762333424?uo=4"
     },
